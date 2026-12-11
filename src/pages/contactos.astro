@@ -1,7 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
-import { site } from "../data/site";
-const tel = (n: string) => "tel:" + n.split("/")[0].replace(/[^\d+]/g, "");
+import { site, tel, telefones, avisoHorario } from "../data/site";
+
 ---
 <Base title="Contactos" description={`Telefones, e-mail, morada e horário do ${site.nome} em Luanda.`}>
   <div class="page">
@@ -10,23 +10,23 @@ const tel = (n: string) => "tel:" + n.split("/")[0].replace(/[^\d+]/g, "");
     </nav>
     <header class="page-head">
       <h1>Contactos</h1>
-      <p class="lead">Em caso de urgência dirija-se directamente à Unidade Central: está aberta 24 horas por dia.</p>
+      <p class="lead" id="urgencia">Em caso de urgência dirija-se directamente à Unidade Central: está aberta 24 horas por dia.</p>
     </header>
 
     <ul class="contacts">
       {site.contactos.map((c) => (
         <li>
           <strong>{c.nome}</strong>
-          <p><a href={tel(c.telefone)}>{c.telefone}</a></p>
+          <ul class="phone-list">{telefones(c.telefone).map((numero) => <li><a href={tel(numero)}>{numero}</a></li>)}</ul>
           {c.email && <p><a href={`mailto:${c.email}`}>{c.email}</a></p>}
         </li>
       ))}
     </ul>
 
-    <div class="story" style="margin-top: 60px;">
+    <div class="story contact-details">
       <div>
         <span class="eyebrow">Morada</span>
-        <h2>Onde estamos.</h2>
+        <h2>Localização</h2>
         <p>{site.morada}</p>
         <div class="actions">
           <a class="button" href={site.mapa}>Abrir no Google Maps ↗</a>
@@ -35,15 +35,16 @@ const tel = (n: string) => "tel:" + n.split("/")[0].replace(/[^\d+]/g, "");
       </div>
       <div>
         <span class="eyebrow">Horário</span>
-        <h2>Quando.</h2>
-        {site.horario.map((h) => <div class="story-detail" style="margin-top: 18px; padding-top: 16px;"><strong>{h.local}</strong><p style="margin-top: 4px;">{h.horas}</p></div>)}
+        <h2>Horários</h2>
+        {site.horario.map((h) => <div class="story-detail" style="margin-top: 18px; padding-top: 16px;"><strong>{h.local}</strong><p style="margin-top: 4px;">{h.horas}{h.confirmar && " (a confirmar)"}</p></div>)}
+        <p class="notice">{avisoHorario}</p>
       </div>
     </div>
 
     <section class="contact section" style="padding-inline: 0; padding-bottom: 0;">
       <div>
         <span class="eyebrow">Reuniões e parcerias</span>
-        <h2>Falemos.</h2>
+        <h2>Contactar a direcção</h2>
         <p>Para fornecedores, patrocinadores ou outras propostas, marque uma reunião com a direcção do hospital.</p>
       </div>
       <a class="button" href="/como-colaborar/agendar-reuniao/">Agendar uma reunião &nbsp;→</a>

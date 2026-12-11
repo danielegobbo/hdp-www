@@ -16,8 +16,8 @@ export const site = {
   horario: [
     { local: "Unidade Central (urgência)", horas: "Todos os dias, 24 horas" },
     // Fonte: pagina "Convénios" del vecchio sito (2020): da confermare con l'ospedale
-    { local: "Consultas externas e de especialidade", horas: "Segunda a sexta, 7:30 – 14:30" },
-    { local: "Postos periféricos", horas: "Segunda a sexta, 7:30 – 14:30" },
+    { local: "Consultas externas e de especialidade", horas: "Segunda a sexta, 7:30 – 14:30", confirmar: true },
+    { local: "Postos periféricos", horas: "Segunda a sexta, 7:30 – 14:30", confirmar: true },
   ],
   contactos: [
     { nome: "Atendimento e Secretaria Geral", telefone: "+244 916 025 301", email: "geral@hospitaldivinaprovidencia.net" },
@@ -36,3 +36,13 @@ export const menu = [
   { label: "Como Colaborar", href: "/como-colaborar/" },
   { label: "Contactos", href: "/contactos/" },
 ];
+
+// Os horários assinalados como "confirmar" provêm do site anterior.
+export const avisoHorario = "Horário de referência, sujeito a confirmação. Contacte o Atendimento antes de se deslocar.";
+export const tel = (n: string) => "tel:" + n.replace(/[^\d+]/g, "");
+export function telefones(n: string) {
+  return n.split("/").map((parte) => {
+    const numero = parte.trim();
+    return numero.startsWith("+") ? numero : "+244 " + numero;
+  });
+}

@@ -27,4 +27,4 @@ Se a sua empresa fornece produtos ou serviços para a área da saúde, saiba [co
 
 ## Falar connosco
 
-Para qualquer proposta de colaboração, escreva para **geral@hospitaldivinaprovidencia.net** ou [agende uma reunião](/como-colaborar/agendar-reuniao/) com a direcção do hospital.
+Para qualquer proposta de colaboração, escreva para **[geral@hospitaldivinaprovidencia.net](mailto:geral@hospitaldivinaprovidencia.net)** ou [agende uma reunião](/como-colaborar/agendar-reuniao/) com a direcção do hospital.

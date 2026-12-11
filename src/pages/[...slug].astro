@@ -7,7 +7,8 @@ import MapaRedeSanitaria from "../components/MapaRedeSanitaria.astro";
 import EsquemaRedeSanitaria from "../components/EsquemaRedeSanitaria.astro";
 import Organigramas from "../components/Organigramas.astro";
 import { todasPaginas, filhas, resumo } from "../lib/paginas";
-import { site } from "../data/site";
+import { unidadesDaRede, avisoEncerramento, mapaUnidade } from "../data/rede-sanitaria";
+import { site, tel, avisoHorario } from "../data/site";
 
 export async function getStaticPaths() {
   const todas = await todasPaginas();
@@ -27,7 +28,9 @@ const isRedeSanitaria = d.slug === "rede-sanitaria";
 const isEspecialidade = d.section === "servicos";
 const consultas = site.horario.find((h) => h.local.startsWith("Consultas")) ?? site.horario[0];
 const fmt = new Intl.DateTimeFormat(site.idioma, { month: "long", year: "numeric" });
-const tel = (n: string) => "tel:" + n.split("/")[0].replace(/[^\d+]/g, "");
+const unidade = unidadesDaRede.find((u) => d.slug === `rede-sanitaria/${u.slug}`);
+const isOndeEstamos = d.slug === "quem-somos/onde-estamos";
+const postos = site.horario.find((h) => h.local.startsWith("Postos"));
 ---
 <Base title={d.title} description={d.description ?? (resumo(pagina) || undefined)}>
   <div class:list={["page", { "page-quem-somos": isQuemSomos }]}>
@@ -46,10 +49,25 @@ const tel = (n: string) => "tel:" + n.split("/")[0].replace(/[^\d+]/g, "");
 
     <div class:list={["layout", { "has-aside": navLateral.length > 1 }]}>
       <article>
+        {unidade && (
+          <section class="unit-access" aria-labelledby="unit-access-heading">
+            <h2 id="unit-access-heading">Informações para a visita</h2>
+            {unidade.encerrada ? <p class="notice closed"><strong>Encerrado.</strong> {avisoEncerramento}</p> : <p>{unidade.resumo}</p>}
+            <p><strong>Localização:</strong> {unidade.local}, Kilamba Kiaxi.</p>
+            <p><strong>Horário:</strong> {unidade.encerrada ? "Sem atendimento indicado." : unidade.slug === "hospital-divina-providencia" ? "Urgência 24 horas; confirme o horário dos outros serviços." : postos ? postos.horas + " (a confirmar)." : avisoHorario} </p>
+            <div class="actions">
+              <a class="button" href={tel(site.telefone)}>Ligar ao Atendimento</a>
+              {!unidade.encerrada && <a class="button ghost" href={mapaUnidade(unidade)}>Como chegar</a>}
+              {unidade.encerrada && <a class="button ghost" href="/rede-sanitaria/">Outras unidades</a>}
+            </div>
+          </section>
+        )}
+        {isOndeEstamos && <p class="notice">Antes de se deslocar, confirme os horários e serviços disponíveis com o <a href={tel(site.telefone)}>Atendimento</a>. A unidade de Santa Teresinha está assinalada como encerrada.</p>}
         {d.image && !isEspecialidade && (
-          <Image src={d.image} alt="" class="hero-img" widths={[480, 800, 1100]} sizes="(min-width: 980px) 42rem, 100vw" loading="eager" />
+          <Image src={d.image} alt={d.title} class="hero-img" widths={[480, 800, 1100]} sizes="(min-width: 980px) 42rem, 100vw" loading="eager" />
         )}
 
+        {isEspecialidade && <nav class="consultation-shortcut" aria-label="Marcação"><a class="button" href="#marcar-titulo">Como marcar uma consulta</a></nav>}
         <div class="prose">
           <Content />
         </div>
@@ -70,13 +88,13 @@ const tel = (n: string) => "tel:" + n.split("/")[0].replace(/[^\d+]/g, "");
               <li>Pergunte em que dias está disponível a consulta de {d.title}.</li>
               <li>No dia marcado traga o seu documento de identificação e, se tiver, exames e receitas anteriores.</li>
             </ol>
-            <p class="marcar-horario"><strong>{consultas.local}:</strong> {consultas.horas.toLowerCase()}.</p>
+            <p class="marcar-horario"><strong>{consultas.local}:</strong> {consultas.horas.toLowerCase()} (a confirmar).</p>
+            <p>{avisoHorario}</p>
           </section>
         )}
 
         {subpaginas.length > 0 && (
-          <section class:list={["subsection", { "subsection-rede": isRedeSanitaria }]}>
-            <span class="eyebrow">{d.title}</span>
+          <section id={d.slug === "servicos" ? "consultas" : undefined} class:list={["subsection", { "subsection-rede": isRedeSanitaria }]}>
             <h2>{d.slug === "servicos" ? "Consultas de especialidade" : "Nesta secção"}</h2>
             <Cards paginas={subpaginas} conteudo={d.slug === "servicos"} colunas={isRedeSanitaria ? 3 : undefined} />
           </section>
@@ -96,7 +114,7 @@ const tel = (n: string) => "tel:" + n.split("/")[0].replace(/[^\d+]/g, "");
             <span class="eyebrow">{secao.data.title}</span>
             <ul>
               {navLateral.map((p) => (
-                <li><a href={`/${p.data.slug}/`} aria-current={p.id === pagina.id ? "page" : undefined}>{p.id === secao.id ? "Apresentação" : p.data.title}</a></li>
+                <li><a href={`/${p.data.slug}/`} aria-current={p.id === pagina.id ? "page" : undefined}>{p.id === secao.id ? "Apresentação" : p.data.title}{unidadesDaRede.some((u) => u.encerrada && p.data.slug === `rede-sanitaria/${u.slug}`) && <span class="status-closed"> · Encerrado</span>}</a></li>
               ))}
             </ul>
           </nav>

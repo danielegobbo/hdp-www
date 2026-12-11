@@ -5,9 +5,9 @@ section: rede-sanitaria
 order: 0
 atualizado: 2026-11-25
 ---
-A rede sanitária do **HDP** é constituída por 5 centros periféricos de saúde e uma unidade central.
+A rede sanitária do **HDP** integra uma unidade central e cinco centros periféricos; Santa Teresinha está assinalada como encerrada.
 
-**Centros Periféricos de Saúde:**
+## Centros periféricos de saúde
 
 1) São João Calábria (SJC), Laboratório, Farmácia
 
@@ -19,21 +19,21 @@ A rede sanitária do **HDP** é constituída por 5 centros periféricos de saúd
 
 5) São Marcos (SM), Laboratório, Farmácia, Oftalmologia
 
-**Unidade Central**:
+## Unidade Central
 
-Ø146 camas (60 Pediatria, 61 Medicina e TB/HIV, 25 CNT);
+- Capacidade de internamento: dados históricos divergentes, a confirmar com a Direcção;
 
-Ø1 Centro de Doenças Infecciosas HIV/SIDA e Tuberculose;
+- Centro de Doenças Infecciosas HIV/SIDA e Tuberculose;
 
-Ø1 Centro Nutricional Terapêutico e de Seguimento;
+- Centro Nutricional Terapêutico e de Seguimento;
 
-Ø11 Consultas de especialidade;
+- Consultas de especialidade: consulte o [directório de serviços](/servicos/);
 
-Ø1 Laboratório de Análises;
+- Laboratório de Análises;
 
-Ø1 Farmácia;
+- Farmácia;
 
-Ø1 Imagiologia (RX, Ecografia, Eco-cardiografia);
+- Imagiologia (RX, Ecografia, Eco-cardiografia);
 
 ![Mapa do Município de Kilamba Kiaxi com a localização dos centros de saúde da rede](../../../assets/img/extraidas/88-1.png)
 

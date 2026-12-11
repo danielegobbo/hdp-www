@@ -6,7 +6,7 @@ order: 1
 description: "Como apresentar uma proposta de fornecimento ao Hospital Divina Providência."
 atualizado: 2026-11-24
 ---
-As empresas que pretendem tornar-se fornecedoras do Hospital Divina Providência podem enviar uma proposta por e-mail para **geral@hospitaldivinaprovidencia.net**.
+As empresas que pretendem tornar-se fornecedoras do Hospital Divina Providência podem enviar uma proposta por e-mail para **[geral@hospitaldivinaprovidencia.net](mailto:geral@hospitaldivinaprovidencia.net)**.
 
 ## O que incluir na proposta
 

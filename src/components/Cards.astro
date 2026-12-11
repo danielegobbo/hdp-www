@@ -1,5 +1,6 @@
 ---
 import { Image } from "astro:assets";
+import { unidadesDaRede } from "../data/rede-sanitaria";
 import { resumo, type Pagina } from "../lib/paginas";
 
 interface Props {
@@ -26,7 +27,10 @@ const { paginas, conteudo = false, colunas, imagens = true } = Astro.props;
   </svg>
 )}
 <ul class:list={["cards", { "cards-icons": conteudo, "cards-3": colunas === 3 }]}>
-  {paginas.map((p) => (
+  {paginas.map((p) => {
+    const unidade = unidadesDaRede.find((u) => p.data.slug === `rede-sanitaria/${u.slug}`);
+    const texto = unidade?.resumo || p.data.description || resumo(p, 110);
+    return (
     <li class="card">
       <a href={`/${p.data.slug}/`}>
         {imagens && p.data.image && (
@@ -36,9 +40,10 @@ const { paginas, conteudo = false, colunas, imagens = true } = Astro.props;
         )}
         <div class="body">
           <h3>{p.data.title}</h3>
-          {resumo(p, 110) && <p>{resumo(p, 110)}</p>}
+          {unidade && <p class="card-local">{unidade.local}{unidade.encerrada && <span class="status-closed"> · Encerrado</span>}</p>}
+          {texto && <p>{texto}</p>}
         </div>
       </a>
     </li>
-  ))}
+  ); })}
 </ul>

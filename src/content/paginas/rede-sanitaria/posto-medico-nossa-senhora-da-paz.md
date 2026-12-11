@@ -6,9 +6,10 @@ order: 4
 image: ../../../assets/img/nsp1.jpg
 atualizado: 2026-11-25
 ---
-As acções sanitárias do Posto Médico Nossa Senhora da Paz desde sempre visaram principalmente à Atenção Primária, considerando como ponto estratégico o desenvolvimento de prestações a nível de Centros de Saúde periféricos, nas áreas mais carentes de cuidados médicos.
 
-**Serviços**
+Esta unidade da rede sanitária do HDP presta cuidados de atenção primária em Golf 2, no Município de Kilamba Kiaxi.
+
+## Serviços de referência
 
 -   Puericultura
 -   Vacinas

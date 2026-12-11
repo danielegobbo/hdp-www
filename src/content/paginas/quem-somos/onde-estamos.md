@@ -15,13 +15,11 @@ atualizado: 2026-11-25
 
 [Ver no Google Maps](https://www.google.com/maps/search/?api=1&query=-8.876395147435874%2C13.268005165664476)
 
-Avenida Pedro De Castra Van Dunem, Bairro Golf, Município Kilamba Kiaxi , Luanda, Angola.
+Avenida Pedro de Castro Van Dunem, S/N, Bairro Golf, Município de Kilamba Kiaxi, Luanda, Angola.
 
-Tel-Fax (+244) 991 144 631 / 916 025 301;
+Atendimento: [+244 916 025 301](tel:+244916025301). Outros números: [Contactos](/contactos/). O número anterior (+244 991 144 631) está sujeito a confirmação.
 
-Site: [http://www.hospitaldivinaprovidencia.net](http://www.hospitaldivinaprovidencia.net);
-
-E-mail: geral@hospitaldivinaprovidencia.net;
+E-mail: [geral@hospitaldivinaprovidencia.net](mailto:geral@hospitaldivinaprovidencia.net).
 
 </section>
 
@@ -29,7 +27,7 @@ E-mail: geral@hospitaldivinaprovidencia.net;
 
 ![Utentes à espera no Centro de Saúde São João Calábria](../../../assets/img/sjc2.jpg)
 
-## Centro de Saúde São João Calábria
+## [Centro de Saúde São João Calábria](/rede-sanitaria/centro-medico-sao-joao-calabria/)
 
 Município de Kilamba Kiaxi, Sub-zona 10
 
@@ -41,7 +39,7 @@ Município de Kilamba Kiaxi, Sub-zona 10
 
 ![Mães com crianças na sala de espera do Centro de Saúde Nossa Senhora da Paz](../../../assets/img/nsp3.jpg)
 
-## Centro de Saúde Nossa Senhora da Paz
+## [Centro de Saúde Nossa Senhora da Paz](/rede-sanitaria/posto-medico-nossa-senhora-da-paz/)
 
 Município de Kilamba Kiaxi, Golf 2
 
@@ -53,7 +51,7 @@ Município de Kilamba Kiaxi, Golf 2
 
 ![Centro de Saúde Santa Catarina](../../../assets/img/sc1.jpg)
 
-## Centro de Saúde Santa Catarina
+## [Centro de Saúde Santa Catarina](/rede-sanitaria/posto-medico-santa-catarina/)
 
 Município de Kilamba Kiaxi, Palanca
 
@@ -65,11 +63,11 @@ Município de Kilamba Kiaxi, Palanca
 
 ![Centro de Saúde Santa Teresinha](../../../assets/img/st1.jpg)
 
-## Centro de Saúde Santa Teresinha
+## [Centro de Saúde Santa Teresinha](/rede-sanitaria/posto-medico-santa-terezinha/)
 
-Município de Kilamba Kiaxi, Sub-zona 7
+Município de Kilamba Kiaxi, Sub-zona 7.
 
-[Ver no Google Maps](https://www.google.com/maps/search/?api=1&query=-8.87164302174692%2C13.26155238429675)
+**Encerrado — confirme alternativas com o Atendimento.**
 
 </section>
 
@@ -77,7 +75,7 @@ Município de Kilamba Kiaxi, Sub-zona 7
 
 ![Sala de espera do Centro Médico São Marcos](../../../assets/img/sm2.jpg)
 
-## Centro Médico São Marcos
+## [Centro Médico São Marcos](/rede-sanitaria/centro-medico-sao-marcos/)
 
 Município de Kilamba Kiaxi, Kapolo 2, zona Sapú.
 

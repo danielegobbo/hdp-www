@@ -6,9 +6,10 @@ order: 6
 image: ../../../assets/img/st1.jpg
 atualizado: 2026-11-25
 ---
-As acções sanitárias do Centro Médico Santa Teresinha desde sempre visaram principalmente à Atenção Primária, considerando como ponto estratégico o desenvolvimento de prestações a nível de Centros de Saúde periféricos, nas áreas mais carentes de cuidados médicos.
 
-**Serviços**
+O Posto Médico Santa Teresinha prestava cuidados de atenção primária à população da Sub-zona 7. A unidade está assinalada como encerrada por falta de recursos e pessoal.
+
+## Serviços anteriormente prestados
 
 -   Puericultura
 -   Vacinas

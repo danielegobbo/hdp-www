@@ -2,7 +2,7 @@
 import { Image, getImage } from "astro:assets";
 import logo from "../assets/logo-transparente.png";
 import fotoPartilha from "../assets/img/hdp-pavilhao.jpg";
-import { site, menu } from "../data/site";
+import { site, menu, tel, avisoHorario } from "../data/site";
 import "../styles/global.css";
 
 interface Props {
@@ -15,7 +15,7 @@ const path = Astro.url.pathname;
 const canonical = new URL(path, Astro.site);
 // "/" (Início) è attivo solo sulla home, le altre voci anche sulle loro sottopagine
 const isActive = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
-const tel = (n: string) => "tel:" + n.split("/")[0].replace(/[^\d+]/g, "");
+
 // Immagine di anteprima per WhatsApp/Facebook (1200x630, formato JPEG per compatibilità)
 const og = await getImage({ src: fotoPartilha, width: 1200, height: 630, fit: "cover", position: "left", format: "jpg" });
 const ogUrl = new URL(og.src, Astro.site);
@@ -48,7 +48,7 @@ const ogUrl = new URL(og.src, Astro.site);
     <a class="skip" href="#conteudo">Saltar para o conteúdo</a>
 
     <header class="header">
-      <a class="logo" href="/" aria-label={`${site.nome}, início`}>
+      <a class="logo" href="/">
         <Image src={logo} alt="" width={34} densities={[1, 2]} loading="eager" />
         <span class="logo-text">Hospital Divina Providência<span>.</span><small>Luanda – Angola</small></span>
       </a>
@@ -71,7 +71,7 @@ const ogUrl = new URL(og.src, Astro.site);
       </details>
     </header>
 
-    <main id="conteudo">
+    <main id="conteudo" tabindex="-1">
       <slot />
     </main>
 
@@ -89,7 +89,8 @@ const ogUrl = new URL(og.src, Astro.site);
         </div>
         <div>
           <span class="eyebrow">Horário</span>
-          {site.horario.map((h) => <p><strong>{h.local}</strong><br />{h.horas}</p>)}
+          {site.horario.map((h) => <p><strong>{h.local}</strong><br />{h.horas}{h.confirmar && " (a confirmar)"}</p>)}
+          <p class="footer-note">{avisoHorario} <a href="/contactos/">Contactos</a>.</p>
         </div>
         <div>
           <span class="eyebrow">Navegação</span>

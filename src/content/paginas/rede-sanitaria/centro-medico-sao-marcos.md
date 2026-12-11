@@ -6,9 +6,10 @@ order: 3
 image: ../../../assets/img/sm2.jpg
 atualizado: 2026-11-25
 ---
-O Centro Médico São Marcos desde sempre visou principalmente à atenção primária, considerando como ponto estratégico o desenvolvimento de prestações a nível de centros de saúde periféricos, nas áreas mais carentes de cuidados médicos.
 
-**Serviços**
+Esta unidade da rede sanitária do HDP presta cuidados de atenção primária em Kapolo 2, zona Sapú, no Município de Kilamba Kiaxi.
+
+## Serviços de referência
 
 -   Puericultura
 -   Vacinas

@@ -6,7 +6,7 @@ order: 4
 description: "Como marcar uma reunião com a direcção do Hospital Divina Providência."
 atualizado: 2026-11-24
 ---
-Para marcar uma reunião com a direcção do hospital, envie um e-mail para **[geral@hospitaldivinaprovidencia.net](mailto:geral@hospitaldivinaprovidencia.net?subject=Pedido%20de%20reuni%C3%A3o)** ou ligue para o **+244 916 025 301**.
+Para marcar uma reunião com a direcção do hospital, envie um e-mail para **[geral@hospitaldivinaprovidencia.net](mailto:geral@hospitaldivinaprovidencia.net?subject=Pedido%20de%20reuni%C3%A3o)** ou ligue para o **[+244 916 025 301](tel:+244916025301)**.
 
 ## Indique no pedido
 

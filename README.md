@@ -77,3 +77,11 @@ public/                file copiati così come sono (favicon, .htaccess)
 arquivo/               contenuti del vecchio sito NON pubblicati (COVID 2020, notizie, progetti, Concept Note…): solo in locale, escluso dal repo
 scripts/               gen-favicon.mjs (icone dal logo), trim-images.mjs (toglie i bordi bianchi dalle foto in src/assets/img/)
 ```
+
+## Controllo editoriale e collaudo
+
+- Gli orari delle consultazioni e dei posti periferici sono marcati **a confirmar** in `src/data/site.ts` finché la Direzione non li valida; non rimuovere l'avviso senza tale riscontro.
+- Lo stato di Santa Teresinha proviene dalla documentazione già presente nel sito e da `src/data/rede-sanitaria.ts`. Dopo una verifica della Direzione, aggiornare stato, descrizione, pagina dedicata, Onde Estamos e testi della rete.
+- Verificare anche la capacità operativa dell'internamento (146/147 letti nei contenuti precedenti), l'elenco effettivo delle specialità (10 schede pubblicate, 11 indicate negli archivi), il numero alternativo +244 991 144 631 e i servizi/orari locali. Non pubblicare nuovi valori senza conferma.
+- Conservare la dicitura delle fotografie ritoccate con IA e verificare le autorizzazioni per le persone riconoscibili prima dell'uso in produzione.
+- Prima della pubblicazione: `npm run build` e `BASE_PATH=/hdp-www npm run build`, controllare le pagine e i link a 320, 375, 768, 1024 e 1366 px, il menu da tastiera, il contrasto, le chiamate telefoniche e il fallback della mappa senza rete.
